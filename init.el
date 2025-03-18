@@ -34,7 +34,7 @@
 ;; (my/load-config "dired")
 ;; (my/load-config "treesit")
 ;; (my/load-config "eglot")
-;; (my/load-config "misc")
+(my/load-config "misc")
 ;; (my/load-config "flyspell")
 ;; (my/load-config "org")
 ;; (my/load-config "org-agenda")
