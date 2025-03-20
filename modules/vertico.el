@@ -6,7 +6,8 @@
 (use-package vertico
   :init
   (vertico-mode)
-  (keymap-set vertico-map "C-h" #'my//vertico-help))
+  :bind (:map vertico-map
+              ("C-h" . my//vertico-help)))
 
 ;; Configure directory extension
 ;; See: https://github.com/minad/vertico

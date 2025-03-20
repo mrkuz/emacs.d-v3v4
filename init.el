@@ -55,9 +55,9 @@
 ;; (my/load-module "my-symbol-at-point-overlay")
 ;; (my/load-module "my-markdown-preview")
 
-;; (my/load-module "vertico")
-;; (my/load-module "orderless")
-;; (my/load-module "marginalia")
+(my/load-module "vertico")
+(my/load-module "orderless")
+(my/load-module "marginalia")
 
 ;; (my/load-module "nerd-icons")
 ;; (my/load-module "monokai-pro-theme")

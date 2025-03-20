@@ -5,9 +5,9 @@
 
 ;; See: https://github.com/oantolin/orderless
 (use-package orderless
-  :init
-  (setq orderless-matching-styles '(orderless-literal orderless-regexp orderless-flex)
-        orderless-style-dispatchers '(my//orderless-regexp-only-dispatcher)
-        completion-styles '(orderless basic)
-        ;; completion-category-defaults nil
-        completion-category-overrides '((file (styles basic partial-completion)))))
+  :custom
+  (completion-styles '(orderless basic))
+  ;; (completion-category-defaults nil)
+  (completion-category-overrides '((file (styles basic partial-completion))))
+  (orderless-matching-styles '(orderless-literal orderless-regexp orderless-flex))
+  (orderless-style-dispatchers '(my//orderless-regexp-only-dispatcher orderless-affix-dispatch)))
