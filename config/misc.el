@@ -17,8 +17,8 @@
 ;; Disable suspend-frame keybinding
 (global-unset-key (kbd "C-z"))
 
-;; Always follow links
-;; (setq vc-follow-symlinks t)
+;; Always follow VC links
+(setq vc-follow-symlinks t)
 
 ;; Disable show matching parens
 ;; (show-paren-mode 0)

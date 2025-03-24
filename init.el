@@ -20,9 +20,10 @@
 ;; (my/load-config "tab-bar")
 
 (my/load-config "startup")
-;; (my/load-config "fonts")
+(my/load-config "theme")
+(my/load-config "fonts")
 ;; (my/load-config "minibuffer")
-;; (my/load-config "scrolling")
+(my/load-config "scrolling")
 ;; (my/load-config "whitespace")
 ;; (my/load-config "backups")
 ;; (my/load-config "calendar")
@@ -63,7 +64,7 @@
 ;; (my/load-module "monokai-pro-theme")
 ;; (my/load-module "pulsar")
 
-;; (my/load-module "consult")
+(my/load-module "consult")
 ;; (my/load-module "embark")
 ;; (my/load-module "crux")
 ;; (my/load-module "bufferlo")
@@ -104,7 +105,7 @@
 
 ;; (my/load-module "powerthesaurus")
 
-;; (my/load-module "nix-ts-mode")
+(my/load-module "nix-ts-mode")
 ;; (my/load-module "markdown-mode")
 ;; (my/load-module "lua-mode")
 ;; (my/load-module "terraform-mode")
