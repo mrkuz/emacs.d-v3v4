@@ -33,7 +33,6 @@
 ;; (my/load-config "dabbrev")
 ;; (my/load-config "ibuffer")
 ;; (my/load-config "dired")
-;; (my/load-config "treesit")
 ;; (my/load-config "eglot")
 (my/load-config "misc")
 ;; (my/load-config "flyspell")
@@ -46,7 +45,7 @@
 ;; (my/load-config "org-protocol")
 ;; (my/load-config "org-refile")
 
-;; (my/load-config "user")
+(my/load-config "user")
 (my/load-config "overrides")
 
 ;;--------------------------------------------------------------------------------------------------
