@@ -71,7 +71,7 @@
 ;; (my/load-module "hungry-delete")
 ;; (my/load-module "move-text")
 ;; (my/load-module "expand-region")
-;; (my/load-module "undo-fu")
+(my/load-module "undo-fu")
 
 ;; (my/load-module "goto-last-change")
 ;; (my/load-module "avy")
