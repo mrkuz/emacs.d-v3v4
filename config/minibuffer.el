@@ -1,5 +1,3 @@
-;; See: https://github.com/minad/vertico
-
 ;; Enable recursive minibuffers
 ;; (setq enable-recursive-minibuffers t)
 ;; (minibuffer-depth-indicate-mode 1)
@@ -8,6 +6,7 @@
   :ensure nil
   :hook (minibuffer-setup . cursor-intangible-mode)
   :custom
+  ;; See: https://github.com/minad/vertico
   (minibuffer-prompt-properties '(read-only t cursor-intangible t face minibuffer-prompt)))
 
 ;; Hide commands in M-x which do not work in the current mode
@@ -20,13 +19,3 @@
   (savehist-mode)
   :custom
   (history-length 100))
-
-;; Add prompt indicator when reading multiple strings ('completing-read-multiple')
-;; (defun my//crm-indicator (args)
-;;   (cons (format "[CRM %s] %s"
-;;                 (replace-regexp-in-string
-;;                  "\\`\\[.*?]\\*\\|\\[.*?]\\*\\'" ""
-;;                  crm-separator)
-;;                 (car args))
-;;         (cdr args)))
-;; (advice-add #'completing-read-multiple :filter-args #'my//crm-indicator)
