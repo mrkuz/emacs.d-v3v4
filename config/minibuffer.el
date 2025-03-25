@@ -4,10 +4,11 @@
 ;; (setq enable-recursive-minibuffers t)
 ;; (minibuffer-depth-indicate-mode 1)
 
-;; Keep cursor out of minibuffer prompt
-;; (setq minibuffer-prompt-properties
-;;       '(read-only t cursor-intangible t face minibuffer-prompt))
-;; (add-hook 'minibuffer-setup-hook #'cursor-intangible-mode)
+(use-package minibuffer
+  :ensure nil
+  :hook (minibuffer-setup . cursor-intangible-mode)
+  :custom
+  (minibuffer-prompt-properties '(read-only t cursor-intangible t face minibuffer-prompt)))
 
 ;; Hide commands in M-x which do not work in the current mode
 (setq read-extended-command-predicate #'command-completion-default-include-p)
