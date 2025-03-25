@@ -29,7 +29,7 @@
 ;; (my/load-config "calendar")
 ;; (my/load-config "isearch")
 ;; (my/load-config "electric")
-;; (my/load-config "recentf")
+(my/load-config "recentf")
 ;; (my/load-config "dabbrev")
 ;; (my/load-config "ibuffer")
 ;; (my/load-config "dired")
@@ -65,7 +65,7 @@
 
 (my/load-module "consult")
 ;; (my/load-module "embark")
-;; (my/load-module "crux")
+(my/load-module "crux")
 ;; (my/load-module "bufferlo")
 
 ;; (my/load-module "hungry-delete")
@@ -75,7 +75,7 @@
 
 ;; (my/load-module "goto-last-change")
 ;; (my/load-module "avy")
-;; (my/load-module "dumb-jump")
+(my/load-module "dumb-jump")
 
 ;; (my/load-module "helpful")
 ;; (my/load-module "which-key")
