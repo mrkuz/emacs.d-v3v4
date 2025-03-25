@@ -77,3 +77,7 @@
 
 ;; Message buffer name after switching
 ;; (add-hook 'buffer-list-update-hook (lambda () (message (buffer-name (current-buffer)))))
+
+(use-package eldoc
+  :diminish eldoc-mode
+  :ensure nil)
