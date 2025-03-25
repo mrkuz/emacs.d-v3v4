@@ -7,6 +7,7 @@
 (my/load-module "no-littering")
 (my/load-module "exec-path-from-shell")
 (my/load-module "diminish")
+(my/load-module "monokai-pro-theme")
 (elpaca-wait)
 
 ;;--------------------------------------------------------------------------------------------------
@@ -15,12 +16,11 @@
 
 ;; (my/load-config "bookmark")
 ;; (my/load-config "ediff")
-;; (my/load-config "modeline")
+(my/load-config "modeline")
 ;; (my/load-config "project")
 ;; (my/load-config "tab-bar")
 
 (my/load-config "startup")
-(my/load-config "theme")
 (my/load-config "fonts")
 (my/load-config "minibuffer")
 (my/load-config "scrolling")
@@ -55,12 +55,14 @@
 ;; (my/load-module "my-symbol-at-point-overlay")
 ;; (my/load-module "my-markdown-preview")
 
+(my/load-module "nerd-icons")
+(my/load-module "doom-modeline")
+
 (my/load-module "vertico")
 (my/load-module "orderless")
 (my/load-module "marginalia")
 
-;; (my/load-module "nerd-icons")
-;; (my/load-module "monokai-pro-theme")
+
 ;; (my/load-module "pulsar")
 
 (my/load-module "consult")

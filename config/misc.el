@@ -53,15 +53,13 @@
 ;; (setq window-divider-default-places 'bottom-only
 ;;       window-divider-default-right-width 1
 ;;       window-divider-default-bottom-width 1)
-;; (add-hook 'after-init-hook (lambda ()
-;;                              (set-face-foreground 'window-divider (face-attribute 'vertical-border :foreground))))
+;; (set-face-foreground 'window-divider (face-attribute 'vertical-border :foreground))
 ;; (window-divider-mode)
 
 ;; Use tab-line to create some space at the top of each window
 ;; (setq tab-line-tabs-function (lambda '()))
 ;; (global-tab-line-mode)
-;; (add-hook 'after-init-hook (lambda ()
-;;                              (set-face-attribute 'tab-line nil :background (face-background 'default) :height 100)))
+;; (set-face-attribute 'tab-line nil :background (face-background 'default) :height 100)
 
 ;; Message buffer name after switching
 ;; (add-hook 'buffer-list-update-hook (lambda () (message (buffer-name (current-buffer)))))
