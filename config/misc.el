@@ -14,6 +14,9 @@
 ;; (setq disabled-command-hook nil)
 ;; (setq disabled-command-function nil)
 
+;; Enable indentation and completion using the TAB key
+(setq tab-always-indent 'complete)
+
 ;; Disable suspend-frame keybinding
 (global-unset-key (kbd "C-z"))
 

@@ -22,7 +22,7 @@
 (my/load-config "startup")
 (my/load-config "theme")
 (my/load-config "fonts")
-;; (my/load-config "minibuffer")
+(my/load-config "minibuffer")
 (my/load-config "scrolling")
 ;; (my/load-config "whitespace")
 ;; (my/load-config "backups")
@@ -85,7 +85,7 @@
 
 ;; (my/load-module "vundo")
 
-;; (my/load-module "corfu")
+(my/load-module "corfu")
 ;; (my/load-module "cape")
 ;; (my/load-module "flyspell-correct")
 ;; (my/load-module "yasnippet")
