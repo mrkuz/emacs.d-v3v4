@@ -1,5 +1,4 @@
 ;; Get rid of minor modes
-(diminish 'eldoc-mode)
 (diminish 'abbrev-mode)
 
 ;; Show date in modeline

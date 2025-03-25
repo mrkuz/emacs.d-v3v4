@@ -3,12 +3,12 @@
 ;; Disable bell
 ;; (setq ring-bell-function 'ignore)
 ;; Always ask for y/n instead of yes/no
-;; (fset 'yes-or-no-p 'y-or-n-p)
+(fset 'yes-or-no-p 'y-or-n-p)
 ;; Ask before exiting emacs
-;; (setq confirm-kill-emacs 'yes-or-no-p)
+(setq confirm-kill-emacs 'yes-or-no-p)
 
 ;; Set fill column
-;; (setq-default fill-column 120)
+(setq-default fill-column 120)
 
 ;; Enable all disabled commands
 ;; (setq disabled-command-hook nil)
@@ -25,11 +25,6 @@
 
 ;; Disable show matching parens
 ;; (show-paren-mode 0)
-
-;; Enable indentation and completion using the TAB key
-;; (setq tab-always-indent 'complete)
-;; Enable completion with C-TAB
-;; (global-set-key (kbd "<C-tab>") 'completion-at-point)
 
 ;; Disable blinking cursor
 (blink-cursor-mode 0)
@@ -49,9 +44,9 @@
 ;;                             (set-face-attribute 'line-number-current-line nil :background 'unspecified)))
 
 ;; Configure fringe
-;; (setq-default left-fringe-width 10)
-;; (setq-default right-fringe-width 10)
-;; (setq-default indicate-buffer-boundaries 'right)
+(setq-default left-fringe-width 10)
+(setq-default right-fringe-width 10)
+(setq-default indicate-buffer-boundaries 'right)
 
 ;; Show all files on completion
 ;; (setq completion-ignored-extensions nil)
