@@ -2,6 +2,7 @@
    :diminish git-gutter-mode
    :init
    (global-git-gutter-mode +1)
-   (setq git-gutter:modified-sign "│")
-   (setq git-gutter:deleted-sign"│")
-   (setq git-gutter:added-sign "│"))
+   :custom
+   (git-gutter:modified-sign "│")
+   (git-gutter:deleted-sign"│")
+   (git-gutter:added-sign "│"))

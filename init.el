@@ -25,7 +25,7 @@
 (my/load-config "minibuffer")
 (my/load-config "scrolling")
 ;; (my/load-config "whitespace")
-;; (my/load-config "backups")
+(my/load-config "backups")
 ;; (my/load-config "calendar")
 ;; (my/load-config "isearch")
 ;; (my/load-config "electric")
@@ -78,7 +78,6 @@
 
 (my/load-module "helpful")
 
-
 (my/load-module "highlight-parentheses")
 ;; (my/load-module "vundo")
 
@@ -93,11 +92,9 @@
 ;; (my/load-module "org-roam")
 ;; (my/load-module "org-appear")
 
-;; (my/load-module "git-gutter")
+(my/load-module "git-gutter")
 ;; (my/load-module "magit")
-
 ;; (my/load-module "age")
-;; (my/load-module "multi-vterm")
 
 (my/load-module "nix-ts-mode")
 ;; (my/load-module "markdown-mode")
