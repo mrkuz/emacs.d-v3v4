@@ -44,6 +44,7 @@
 ;; (my/load-config "org-indent")
 ;; (my/load-config "org-protocol")
 ;; (my/load-config "org-refile")
+(my/load-config "which-key")
 
 (my/load-config "user")
 (my/load-config "overrides")
@@ -76,7 +77,7 @@
 (my/load-module "dumb-jump")
 
 (my/load-module "helpful")
-;; (my/load-module "which-key")
+
 
 (my/load-module "highlight-parentheses")
 ;; (my/load-module "vundo")

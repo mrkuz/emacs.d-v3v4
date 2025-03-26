@@ -8,8 +8,9 @@
       (kill-buffer source))))
 
 (use-package helpful
+  :custom
+  (helpful-switch-buffer-function 'my//helpful-switch-buffer)
   :init
-  (setq helpful-switch-buffer-function 'my//helpful-switch-buffer)
   (require 'help-fns)
   (defalias 'describe-function 'helpful-function)
   (defalias 'describe-variable 'helpful-variable)
