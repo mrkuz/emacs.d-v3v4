@@ -18,7 +18,7 @@
 ;; (my/load-config "ediff")
 (my/load-config "modeline")
 ;; (my/load-config "project")
-;; (my/load-config "tab-bar")
+(my/load-config "tab-bar")
 
 (my/load-config "startup")
 (my/load-config "fonts")
@@ -65,8 +65,6 @@
 (my/load-module "consult")
 ;; (my/load-module "embark")
 
-;; (my/load-module "bufferlo")
-
 (my/load-module "crux")
 (my/load-module "hungry-delete")
 ;; (my/load-module "move-text")
@@ -74,7 +72,6 @@
 (my/load-module "undo-fu")
 
 ;; (my/load-module "goto-last-change")
-;; (my/load-module "avy")
 (my/load-module "dumb-jump")
 
 ;; (my/load-module "helpful")

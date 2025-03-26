@@ -8,7 +8,5 @@
       tab-bar-new-tab-choice "*scratch*")
 
 (tab-bar-mode)
-
-(add-hook 'after-init-hook (lambda ()
-                             (set-face-attribute 'tab-bar nil :box (list :line-width 8 :color (face-background 'default)))
-                             (set-face-attribute 'tab-bar-tab nil :underline nil)))
+(set-face-attribute 'tab-bar nil :box (list :line-width 4 :color (face-background 'default)))
+(set-face-attribute 'tab-bar-tab nil :underline nil)
