@@ -1,7 +1,8 @@
 (use-package highlight-parentheses
   :diminish highlight-parentheses-mode
-  :init
-  (setq highlight-parentheses-delay 0)
+  :custom
+  (highlight-parentheses-delay 0)
   ;; Highlight parens right before cursor
-  (setq hl-paren-highlight-adjacent t)
+  (hl-paren-highlight-adjacent t)
+  :init
   (global-highlight-parentheses-mode))

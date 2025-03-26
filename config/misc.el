@@ -24,7 +24,7 @@
 (setq vc-follow-symlinks t)
 
 ;; Disable show matching parens
-;; (show-paren-mode 0)
+(show-paren-mode 0)
 
 ;; Disable blinking cursor
 (blink-cursor-mode 0)
@@ -48,21 +48,6 @@
 
 ;; Show all files on completion
 ;; (setq completion-ignored-extensions nil)
-
-;; Enable window dividers
-;; (setq window-divider-default-places 'bottom-only
-;;       window-divider-default-right-width 1
-;;       window-divider-default-bottom-width 1)
-;; (set-face-foreground 'window-divider (face-attribute 'vertical-border :foreground))
-;; (window-divider-mode)
-
-;; Use tab-line to create some space at the top of each window
-;; (setq tab-line-tabs-function (lambda '()))
-;; (global-tab-line-mode)
-;; (set-face-attribute 'tab-line nil :background (face-background 'default) :height 100)
-
-;; Message buffer name after switching
-;; (add-hook 'buffer-list-update-hook (lambda () (message (buffer-name (current-buffer)))))
 
 (use-package eldoc
   :diminish eldoc-mode

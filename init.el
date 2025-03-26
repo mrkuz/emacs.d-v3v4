@@ -66,18 +66,19 @@
 ;; (my/load-module "embark")
 
 (my/load-module "crux")
-(my/load-module "hungry-delete")
-;; (my/load-module "move-text")
-;; (my/load-module "expand-region")
-(my/load-module "undo-fu")
 
-;; (my/load-module "goto-last-change")
+(my/load-module "hungry-delete")
+(my/load-module "move-text")
+(my/load-module "expand-region")
+(my/load-module "undo-fu")
+(my/load-module "goto-last-change")
+
 (my/load-module "dumb-jump")
 
-;; (my/load-module "helpful")
+(my/load-module "helpful")
 ;; (my/load-module "which-key")
 
-;; (my/load-module "highlight-parentheses")
+(my/load-module "highlight-parentheses")
 ;; (my/load-module "vundo")
 
 (my/load-module "corfu")
