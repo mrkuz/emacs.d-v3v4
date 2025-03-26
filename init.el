@@ -1,7 +1,6 @@
 ;;--------------------------------------------------------------------------------------------------
 ;; Basic modules
 ;;--------------------------------------------------------------------------------------------------
-
 (my/load-module "elpaca")
 (elpaca-wait)
 (my/load-module "no-littering")
@@ -53,12 +52,10 @@
 ;; Modules
 ;;--------------------------------------------------------------------------------------------------
 
-;; (my/load-module "my-symbol-at-point-overlay")
 ;; (my/load-module "my-markdown-preview")
 
 (my/load-module "nerd-icons")
 (my/load-module "doom-modeline")
-(my/load-module "pulsar")
 
 (my/load-module "vertico")
 (my/load-module "orderless")
@@ -67,23 +64,23 @@
 ;; (my/load-module "embark")
 
 (my/load-module "crux")
-
 (my/load-module "hungry-delete")
 (my/load-module "move-text")
 (my/load-module "expand-region")
 (my/load-module "undo-fu")
 (my/load-module "goto-last-change")
-
 (my/load-module "dumb-jump")
-
 (my/load-module "helpful")
+(my/load-module "vundo")
+(my/load-module "treesit-auto")
+;; (my/load-module "flyspell-correct")
 
+(my/load-module "pulsar")
 (my/load-module "highlight-parentheses")
-;; (my/load-module "vundo")
+(my/load-module "git-gutter")
 
 (my/load-module "corfu")
 ;; (my/load-module "cape")
-;; (my/load-module "flyspell-correct")
 ;; (my/load-module "yasnippet")
 
 ;; (my/load-module "org-bullets")
@@ -92,14 +89,13 @@
 ;; (my/load-module "org-roam")
 ;; (my/load-module "org-appear")
 
-(my/load-module "git-gutter")
 ;; (my/load-module "magit")
 ;; (my/load-module "age")
 
 (my/load-module "nix-ts-mode")
 ;; (my/load-module "markdown-mode")
-;; (my/load-module "lua-mode")
-;; (my/load-module "terraform-mode")
+(my/load-module "lua-mode")
+(my/load-module "terraform-mode")
 
 ;; (elpaca-wait)
 ;; (my/load-module "hydra")
