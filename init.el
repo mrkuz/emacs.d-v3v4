@@ -57,19 +57,17 @@
 
 (my/load-module "nerd-icons")
 (my/load-module "doom-modeline")
+(my/load-module "pulsar")
 
 (my/load-module "vertico")
 (my/load-module "orderless")
 (my/load-module "marginalia")
-
-
-;; (my/load-module "pulsar")
-
 (my/load-module "consult")
 ;; (my/load-module "embark")
-(my/load-module "crux")
+
 ;; (my/load-module "bufferlo")
 
+(my/load-module "crux")
 (my/load-module "hungry-delete")
 ;; (my/load-module "move-text")
 ;; (my/load-module "expand-region")
@@ -83,8 +81,6 @@
 ;; (my/load-module "which-key")
 
 ;; (my/load-module "highlight-parentheses")
-;; (my/load-module "olivetti")
-
 ;; (my/load-module "vundo")
 
 (my/load-module "corfu")
@@ -103,8 +99,6 @@
 
 ;; (my/load-module "age")
 ;; (my/load-module "multi-vterm")
-
-;; (my/load-module "powerthesaurus")
 
 (my/load-module "nix-ts-mode")
 ;; (my/load-module "markdown-mode")
