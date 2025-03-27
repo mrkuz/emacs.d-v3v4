@@ -52,7 +52,7 @@
 ;; Modules
 ;;--------------------------------------------------------------------------------------------------
 
-;; (my/load-module "my-markdown-preview")
+(my/load-module "my-markdown-preview")
 
 (my/load-module "nerd-icons")
 (my/load-module "doom-modeline")
@@ -61,7 +61,7 @@
 (my/load-module "orderless")
 (my/load-module "marginalia")
 (my/load-module "consult")
-;; (my/load-module "embark")
+(my/load-module "embark")
 
 (my/load-module "crux")
 (my/load-module "hungry-delete")
@@ -89,11 +89,12 @@
 ;; (my/load-module "org-roam")
 ;; (my/load-module "org-appear")
 
-;; (my/load-module "magit")
-;; (my/load-module "age")
+(my/load-module "magit")
+(my/load-module "age")
 
 (my/load-module "nix-ts-mode")
-;; (my/load-module "markdown-mode")
+(my/load-module "kotlin-ts-mode")
+(my/load-module "markdown-mode")
 (my/load-module "lua-mode")
 (my/load-module "terraform-mode")
 

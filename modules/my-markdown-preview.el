@@ -1,6 +1,6 @@
 (use-package simple-httpd
-  :config
-  (setq httpd-port 7070))
+  :custom
+  (httpd-port 7070))
 
 (use-package impatient-mode)
 
@@ -45,4 +45,3 @@
   (impatient-mode)
   (imp-set-user-filter 'my//markdown-filter)
   (imp-visit-buffer))
-
