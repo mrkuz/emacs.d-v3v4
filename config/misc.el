@@ -12,7 +12,7 @@
 
 ;; Enable all disabled commands
 ;; (setq disabled-command-hook nil)
-;; (setq disabled-command-function nil)
+(setq disabled-command-function nil)
 
 ;; Enable indentation and completion using the TAB key
 (setq tab-always-indent 'complete)
