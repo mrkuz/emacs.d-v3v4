@@ -29,7 +29,7 @@
 ;; (my/load-config "isearch")
 ;; (my/load-config "electric")
 (my/load-config "recentf")
-;; (my/load-config "dabbrev")
+(my/load-config "dabbrev")
 ;; (my/load-config "ibuffer")
 ;; (my/load-config "dired")
 ;; (my/load-config "eglot")
@@ -80,8 +80,8 @@
 (my/load-module "git-gutter")
 
 (my/load-module "corfu")
-;; (my/load-module "cape")
-;; (my/load-module "yasnippet")
+(my/load-module "cape")
+(my/load-module "yasnippet")
 
 ;; (my/load-module "org-bullets")
 ;; (my/load-module "org-ql")

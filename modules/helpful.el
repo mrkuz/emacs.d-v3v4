@@ -7,11 +7,12 @@
       (insert-buffer-substring source)
       (kill-buffer source))))
 
+(require 'help-fns)
+
 (use-package helpful
   :custom
   (helpful-switch-buffer-function 'my//helpful-switch-buffer)
   :init
-  (require 'help-fns)
   (defalias 'describe-function 'helpful-function)
   (defalias 'describe-variable 'helpful-variable)
   (defalias 'describe-symbol 'helpful-symbol))
