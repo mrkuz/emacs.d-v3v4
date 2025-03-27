@@ -73,7 +73,7 @@
 (my/load-module "helpful")
 (my/load-module "vundo")
 (my/load-module "treesit-auto")
-;; (my/load-module "flyspell-correct")
+(my/load-module "flyspell-correct")
 
 (my/load-module "pulsar")
 (my/load-module "highlight-parentheses")
