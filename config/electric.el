@@ -1,6 +1,6 @@
 (use-package electric
   :ensure nil
-  :init
+  :config
   ;; Automatically close parens
   (electric-pair-mode 1)
   ;; Don't insert closing pair before non-whitespace characters and for '<'

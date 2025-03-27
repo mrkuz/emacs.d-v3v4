@@ -1,39 +1,13 @@
 (use-package hydra)
 (elpaca-wait)
 
-(defun my/zen-mode ()
-  "Mode for distraction free editing"
-  (interactive)
-  (setq-local cursor-type 'bar)
-  (setq mode-line-format "")
-  (setq header-line-format "")
-  (tab-bar-mode -1)
-  (olivetti-mode))
-
-(defun my/elpaca-update ()
-  "Update Elpaca packages"
-  (interactive)
-  (elpaca-update-menus)
-  (elpaca-update-all t)
-  (elpaca-write-lockfile (expand-file-name "elpaca/packages.lock" user-emacs-directory)))
-
-(defun my/terminal ()
-  "Create new terminal"
-  (interactive)
-  (multi-vterm))
-
-(defun my/find-note ()
-  "Find note"
-  (interactive)
-  (org-roam-node-find))
-
 (defhydra my/hydra-create (:color blue :hint nil :pre (message "Create"))
   "
   _s_ Scratch buffer
   _t_ Terminal
   "
   ("s" crux-create-scratch-buffer)
-  ("t" my/terminal)
+  ("t" multi-vterm)
   ("q" nil))
 
 (defhydra my/hydra-desktop (:color blue :hint nil :pre (message "Desktop"))
@@ -49,41 +23,27 @@
   "
   _d_ Duplicate
   _f_ Format buffer
+  _s_ Insert snippet
   "
   ("d" crux-duplicate-current-line-or-region)
   ("f" crux-cleanup-buffer-or-region)
+  ("s" yas-insert-snippet)
   ("q" nil))
 
 (defhydra my/hydra-goto (:color blue :hint nil :pre (message "Go to"))
   "
-  _l_ Last change   _i_ Interactive menu
-  _w_ Word
+  _l_ Last change
   "
-  ("i" consult-imenu)
   ("l" goto-last-change)
-  ("w" avy-goto-word-1)
-  ("q" nil))
-
-(defhydra my/hydra-insert (:color blue :hint nil :pre (message "Insert"))
-  "
-  _s_ Snippet
-  "
-  ("s" yas-insert-snippet)
   ("q" nil))
 
 (defhydra my/hydra-open (:color blue :hint nil :pre (message "Open"))
   "
-  _c_ Emacs configuration    _t_ todo.org    _a_ Agenda
-  _r_ Recent file            _n_ Note
-  _u_ Undo history           _j_ Journal
+  _c_ Emacs configuration
+  _r_ Recent file
   "
-  ("a" my/org-ql-agenda)
   ("c" (find-file user-init-file))
-  ("j" my/open-journal-file)
-  ("n" my/find-note)
   ("r" consult-recent-file)
-  ("t" my/org-find-todo)
-  ("u" vundo)
   ("q" nil))
 
 (defhydra my/hydra-help (:color blue :hint nil :pre (message "Help"))
@@ -98,7 +58,7 @@
 (defhydra my/hydra-git (:color blue :hint nil :pre (message "Git"))
   "
   _f_ Act on file     _d_ Diff hunk
-  _c_ Run command     _r_ Revert hunk     
+  _c_ Run command     _r_ Revert hunk
   _s_ Show status
   "
   ("d" git-gutter:popup-hunk)
@@ -110,8 +70,9 @@
 
 (defhydra my/hydra-packages (:color blue :hint nil :pre (message "Packages"))
   "
-  _u_ Update all       _m_ Manage packages
+  _u_ Update all
   _t_ Try
+  _m_ Manage packages
   "
   ("m" elpaca-manager)
   ("t" elpaca-try)
@@ -120,13 +81,14 @@
 
 (defhydra my/hydra-toggle (:color blue :hint nil :pre (message "Toggle"))
   "
-  _w_ Whitespace mode
+  _l_ Display line nunbers     _w_ Whitespace mode
   _v_ Visual line mode
-  _z_ Zen mode
+  _r_ Read-only mode
   "
+  ("l" display-line-numbers-mode)
+  ("r" view-mode)
   ("v" visual-line-mode)
   ("w" whitespace-mode)
-  ("z" my/zen-mode)
   ("q" nil))
 
 (defhydra my/hydra-spelling (:color blue :hint nil :pre (message "Spelling"))
@@ -140,18 +102,11 @@
   ("p" flyspell-correct-move)
   ("q" nil))
 
-(defhydra my/hydra-tools (:color blue :hint nil :pre (message "Tools"))
-  "
-  _p_ Power Thesaurus
-  "
-  ("p" powerthesaurus-lookup-dwim)
-  ("q" nil))
-
 (defhydra my/hydra (:color blue :hint nil :pre (message "General commands"))
   "
-  _c_ Create…   _e_ Edit…     _G_ Git…        _P_ Packages…   _x_ Expand region
-  _o_ Open…     _i_ Insert…   _s_ Spelling…   _h_ Help…       _;_ Embark
-  _g_ Go to…    _t_ Toggle…   _T_ Tools…      _D_ Desktop…    _R_ Reload configuration
+  _c_ Create…   _e_ Edit…      _s_ Spelling…    _P_ Packages…   _x_ Expand region
+  _o_ Open…     _G_ Git…       _h_ Help…                      _;_ Embark
+  _g_ Go to…    _t_ Toggle…    _D_ Desktop…                   _R_ Reload configuration
   "
   (";" embark-act)
   ("c" my/hydra-create/body)
@@ -160,7 +115,6 @@
   ("g" my/hydra-goto/body)
   ("G" my/hydra-git/body)
   ("h" my/hydra-help/body)
-  ("i" my/hydra-insert/body)
   ("o" my/hydra-open/body)
   ("R" (load-file user-init-file))
   ("s" my/hydra-spelling/body)
@@ -172,4 +126,3 @@
 
 (global-set-key (kbd "C-;") 'my/hydra/body)
 (global-set-key (kbd "C-ö") 'my/hydra/body)
-

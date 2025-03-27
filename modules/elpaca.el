@@ -45,3 +45,9 @@
   (elpaca-use-package-mode)
   (setq use-package-always-ensure t))
 
+(defun my/elpaca-update ()
+  "Update Elpaca packages"
+  (interactive)
+  (elpaca-update-menus)
+  (elpaca-update-all t)
+  (elpaca-write-lockfile (expand-file-name "elpaca/packages.lock" user-emacs-directory)))

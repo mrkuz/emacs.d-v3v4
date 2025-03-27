@@ -1,8 +1,8 @@
 (use-package ibuffer
   :ensure nil
-  :init
+  :custom
   ;; Always use new window
-  (setq ibuffer-use-other-window t)
+  (ibuffer-use-other-window t)
   :bind (
          ([remap list-buffers] . 'ibuffer)
          :map ibuffer-name-map

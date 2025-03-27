@@ -16,7 +16,7 @@
 (my/load-config "bookmark")
 (my/load-config "ediff")
 (my/load-config "modeline")
-;; (my/load-config "project")
+(my/load-config "project")
 (my/load-config "tab-bar")
 
 (my/load-config "startup")
@@ -26,13 +26,12 @@
 (my/load-config "whitespace")
 (my/load-config "backups")
 (my/load-config "calendar")
-;; (my/load-config "isearch")
-;; (my/load-config "electric")
+(my/load-config "isearch")
+(my/load-config "electric")
 (my/load-config "recentf")
 (my/load-config "dabbrev")
-;; (my/load-config "ibuffer")
+(my/load-config "ibuffer")
 (my/load-config "dired")
-;; (my/load-config "eglot")
 (my/load-config "misc")
 (my/load-config "flyspell")
 ;; (my/load-config "org")
@@ -89,6 +88,7 @@
 ;; (my/load-module "org-roam")
 ;; (my/load-module "org-appear")
 
+(my/load-module "multi-vterm")
 (my/load-module "magit")
 (my/load-module "age")
 
@@ -98,5 +98,4 @@
 (my/load-module "lua-mode")
 (my/load-module "terraform-mode")
 
-;; (elpaca-wait)
-;; (my/load-module "hydra")
+(my/load-module "hydra")

@@ -1,6 +1,6 @@
 (use-package isearch
   :ensure nil
-  :init
+  :custom
   ;; Show number of matches when searching
-  (setq isearch-lazy-count t))
+  (isearch-lazy-count t))
 
