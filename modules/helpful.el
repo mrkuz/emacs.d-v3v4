@@ -11,9 +11,4 @@
 
 (use-package helpful
   :custom
-  (helpful-switch-buffer-function 'my//helpful-switch-buffer)
-  :init
-  (defalias 'describe-function 'helpful-function)
-  (defalias 'describe-variable 'helpful-variable)
-  (defalias 'describe-symbol 'helpful-symbol))
-
+  (helpful-switch-buffer-function 'my//helpful-switch-buffer))

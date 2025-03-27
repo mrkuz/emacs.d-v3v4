@@ -50,4 +50,4 @@
   (interactive)
   (elpaca-update-menus)
   (elpaca-update-all t)
-  (elpaca-write-lockfile (expand-file-name "elpaca/packages.lock" user-emacs-directory)))
+  (elpaca-write-lock-file (expand-file-name "elpaca/packages.lock" user-emacs-directory)))
