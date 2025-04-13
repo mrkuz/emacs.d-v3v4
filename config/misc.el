@@ -47,7 +47,7 @@
 (setq-default indicate-buffer-boundaries 'right)
 
 ;; Show all files on completion
-;; (setq completion-ignored-extensions nil)
+(setq completion-ignored-extensions nil)
 
 (use-package eldoc
   :diminish eldoc-mode
