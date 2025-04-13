@@ -82,7 +82,7 @@
 (my/load-module "cape")
 (my/load-module "yasnippet")
 
-;; (my/load-module "org-bullets")
+(my/load-module "org-bullets")
 ;; (my/load-module "org-ql")
 ;; (my/load-module "org-journal")
 ;; (my/load-module "org-roam")
