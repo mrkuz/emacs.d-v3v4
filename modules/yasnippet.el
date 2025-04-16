@@ -7,3 +7,9 @@
 
 (use-package yasnippet-snippets
   :after yasnippet)
+
+(use-package yasnippet-capf
+  :after cape
+  :config
+  (add-to-list 'my//completion-functions #'yasnippet-capf))
+
