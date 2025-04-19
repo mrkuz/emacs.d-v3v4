@@ -3,6 +3,11 @@
   (interactive)
   (find-file (concat org-directory "/todo.org")))
 
+(defun my/org-create-ids ()
+  "Add IDs to all headings"
+  (interactive)
+  (org-map-entries 'org-id-get-create))
+
 ;; Ask for timestamp for some states
 (defun my//org-trigger-hook (args)
   (setq new-state (plist-get args :to))
@@ -14,8 +19,9 @@
 
 (use-package org
   :ensure nil
+  :init
+  (setq org-directory "~/org")
   :custom
-  (org-directory "~/org")
   ;; Hide ephasis marker characters
   (org-hide-emphasis-markers t)
   ;; Open files with two levels open
@@ -28,6 +34,8 @@
   (org-special-ctrl-a/e t)
   ;; Insert log notes into LOGBOOK
   (org-log-into-drawer t)
+  ;; Use IDs for linking
+  (org-id-link-to-org-use-id t)
   ;; TODO keywords
   (org-todo-keywords '(
                        (sequence "TODO(t!)" "NEXT(n!)" "SCHEDULED(.!)" "STAGED(:!)" "WAITING(w!)" "|" "DONE(d!)" "CANCELED(c!)")
