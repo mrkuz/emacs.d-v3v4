@@ -1,10 +1,11 @@
 (use-package ob
   :ensure nil
-  :init
+  :custom
   ;; Don't auto-indent source
-  (setq org-src-preserve-indentation t)
+  (org-src-preserve-indentation t)
   ;; Don't ask for confirmation on evaluate
-  (setq org-confirm-babel-evaluate nil)
+  (org-confirm-babel-evaluate nil)
+  :config
   ;; Load language support
   (org-babel-do-load-languages 'org-babel-load-languages
                                '((emacs-lisp . t)

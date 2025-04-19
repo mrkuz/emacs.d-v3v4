@@ -1,6 +1,6 @@
 (use-package org-agenda
   :ensure nil
-  :init
-  (setq org-agenda-files '("~/org/todo.org" "~/org/roles/" "~/org/projects/" "~/org/calendar/" "~/org/mobile/"))
+  :custom
+  (org-agenda-files '("~/org/todo.org" "~/org/projects/"))
   :bind (("C-c a" . 'org-agenda)))
 

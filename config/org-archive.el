@@ -3,8 +3,8 @@
 
 (use-package org-archive
   :ensure nil
-  :init
-  (setq org-archive-location (my//get-archive-location))
+  :custom
+  (org-archive-location (my//get-archive-location))
   ;; Don't add header to archive file
-  (setq org-archive-file-header-format nil))
+  (org-archive-file-header-format nil))
 
