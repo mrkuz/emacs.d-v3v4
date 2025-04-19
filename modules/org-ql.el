@@ -27,7 +27,7 @@
               (propertize (concat " (" date first rest ")") 'face 'shadow)))))
 
 (defun my/org-ql-agenda ()
-  "Show agenda."
+  "Show agenda"
   (interactive)
   (let (
         (tomorrow (format-time-string "%Y-%m-%d" (org-read-date nil t "+2d")))

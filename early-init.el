@@ -39,11 +39,11 @@
 ;;--------------------------------------------------------------------------------------------------
 
 (defun my/load-config (name)
-  "Load config by name."
+  "Load config by name"
   (load-file (expand-file-name (concat name ".el") (concat user-emacs-directory "/config"))))
 
 (defun my/load-module (name)
-  "Load module by name."
+  "Load module by name"
   (load-file (expand-file-name (concat name ".el") (concat user-emacs-directory "/modules"))))
 
 ;;--------------------------------------------------------------------------------------------------

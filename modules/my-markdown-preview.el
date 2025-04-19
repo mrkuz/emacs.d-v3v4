@@ -38,7 +38,7 @@
          (current-buffer)))
 
 (defun my/markdown-preview ()
-  "Preview markdown."
+  "Preview markdown"
   (interactive)
   (unless (process-status "httpd")
     (httpd-start))

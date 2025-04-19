@@ -41,9 +41,11 @@
   "
   _c_ Emacs configuration
   _r_ Recent file
+  _t_ todo.org
   "
   ("c" (find-file user-init-file))
   ("r" consult-recent-file)
+  ("t" my/org-find-todo)
   ("q" nil))
 
 (defhydra my/hydra-help (:color blue :hint nil :pre (message "Help"))

@@ -34,7 +34,7 @@
 (my/load-config "dired")
 (my/load-config "misc")
 (my/load-config "flyspell")
-;; (my/load-config "org")
+(my/load-config "org")
 ;; (my/load-config "org-agenda")
 ;; (my/load-config "org-archive")
 ;; (my/load-config "org-babel")
@@ -97,7 +97,7 @@
 ;; (my/load-module "org-ql")
 ;; (my/load-module "org-journal")
 ;; (my/load-module "org-roam")
-;; (my/load-module "org-appear")
+(my/load-module "org-appear")
 
 ;; Miscellaneous
 (my/load-module "helpful")
