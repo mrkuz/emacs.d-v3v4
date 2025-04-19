@@ -41,7 +41,7 @@
 (my/load-config "org-capture")
 (my/load-config "org-indent")
 ;; (my/load-config "org-protocol")
-;; (my/load-config "org-refile")
+(my/load-config "org-refile")
 (my/load-config "which-key")
 
 (my/load-config "user")
