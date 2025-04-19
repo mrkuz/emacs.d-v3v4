@@ -15,10 +15,10 @@
 
 (my/load-config "bookmark")
 (my/load-config "ediff")
+(my/load-config "smerge")
 (my/load-config "modeline")
 (my/load-config "project")
 (my/load-config "tab-bar")
-
 (my/load-config "startup")
 (my/load-config "fonts")
 (my/load-config "minibuffer")
@@ -90,6 +90,7 @@
 
 ;; AI
 (my/load-module "gptel")
+(my/load-module "elysium")
 
 ;; Org
 (my/load-module "org-bullets")
