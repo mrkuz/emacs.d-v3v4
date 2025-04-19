@@ -53,45 +53,60 @@
 
 (my/load-module "my-markdown-preview")
 
+;; Theme
 (my/load-module "nerd-icons")
 (my/load-module "doom-modeline")
 
+;; Essentials
 (my/load-module "vertico")
 (my/load-module "orderless")
 (my/load-module "marginalia")
 (my/load-module "consult")
 (my/load-module "embark")
 
+;; Editing
 (my/load-module "crux")
 (my/load-module "hungry-delete")
 (my/load-module "move-text")
 (my/load-module "expand-region")
+
+;; Undo
 (my/load-module "undo-fu")
+(my/load-module "vundo")
+
+;; Navigation
 (my/load-module "goto-last-change")
 (my/load-module "dumb-jump")
-(my/load-module "helpful")
-(my/load-module "vundo")
-(my/load-module "treesit-auto")
-(my/load-module "flyspell-correct")
 
+;; Visual clues
 (my/load-module "pulsar")
 (my/load-module "highlight-parentheses")
 (my/load-module "git-gutter")
 
+;; Completion
 (my/load-module "corfu")
 (my/load-module "cape")
 (my/load-module "yasnippet")
 
+;; AI
+(my/load-module "gptel")
+
+;; Org
 (my/load-module "org-bullets")
 ;; (my/load-module "org-ql")
 ;; (my/load-module "org-journal")
 ;; (my/load-module "org-roam")
 ;; (my/load-module "org-appear")
 
+;; Miscellaneous
+(my/load-module "helpful")
+(my/load-module "treesit-auto")
+(my/load-module "flyspell-correct")
 (my/load-module "multi-vterm")
 (my/load-module "magit")
 (my/load-module "age")
 
+;; Modes
 (my/load-module "nix-ts-mode")
 (my/load-module "kotlin-ts-mode")
 (my/load-module "markdown-mode")

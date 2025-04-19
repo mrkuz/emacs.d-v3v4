@@ -1,4 +1,8 @@
-((lv :source #1="elpaca-menu-lock-file" :recipe
+((consult-omni :source #1="elpaca-menu-lock-file" :recipe
+               (:source "Init file" :protocol https :inherit t :depth treeless :type git :host github :repo
+                        "armindarvish/consult-omni" :branch "main" :files (:defaults "sources/*.el") :package
+                        "consult-omni" :ref "d0a24058bf0dda823e5f1efcae5da7dc0efe6bda"))
+ (lv :source #1# :recipe
      (:package "lv" :repo "abo-abo/hydra" :fetcher github :files ("lv.el") :source "MELPA" :protocol https :inherit t
                :depth treeless :ref "59a2a45a35027948476d1d7751b0f0215b1e61aa"))
  (hcl-mode :source #1# :recipe
@@ -140,6 +144,22 @@
                                    "*-pkg.el"))
                         :source "MELPA" :protocol https :inherit t :depth treeless :ref
                         "36746d85870dac5aaee6b9af4aa1c3c0ef21a905"))
+ (org-bullets :source #1# :recipe
+              (:package "org-bullets" :fetcher github :repo "integral-dw/org-bullets" :files
+                        ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
+                         "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
+                         (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
+                                   "*-pkg.el"))
+                        :source "MELPA" :protocol https :inherit t :depth treeless :ref
+                        "767f55feb58b840a5a04eabfc3fbbf0d257c4792"))
+ (yasnippet-capf :source #1# :recipe
+                 (:package "yasnippet-capf" :fetcher github :repo "elken/yasnippet-capf" :files
+                           ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
+                            "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
+                            (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
+                                      "*-pkg.el"))
+                           :source "MELPA" :protocol https :inherit t :depth treeless :ref
+                           "de6446732b106965ea583c9e076770694f7226b8"))
  (yasnippet-snippets :source #1# :recipe
                      (:package "yasnippet-snippets" :repo "AndreaCrotti/yasnippet-snippets" :fetcher github :files
                                ("*.el" "snippets" ".nosearch") :source "MELPA" :protocol https :inherit t :depth
