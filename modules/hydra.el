@@ -106,9 +106,9 @@
 
 (defhydra my/hydra (:color blue :hint nil :pre (message "General commands"))
   "
-  _c_ Create…   _e_ Edit…      _s_ Spelling…    _P_ Packages…   _x_ Expand region
-  _o_ Open…     _G_ Git…       _h_ Help…                      _;_ Embark
-  _g_ Go to…    _t_ Toggle…    _D_ Desktop…                   _R_ Reload configuration
+  _c_ Create…   _e_ Edit…      _s_ Spelling…    _P_ Packages…   _x_   Expand region    _R_ Reload configuration
+  _o_ Open…     _G_ Git…       _h_ Help…                      _;_   Embark
+  _g_ Go to…    _t_ Toggle…    _D_ Desktop…                   _TAB_ Snippet
   "
   (";" embark-act)
   ("c" my/hydra-create/body)
@@ -124,6 +124,7 @@
   ("t" my/hydra-toggle/body)
   ("T" my/hydra-tools/body)
   ("x" er/expand-region)
+  ("TAB" yas-expand)
   ("q" nil))
 
 (global-set-key (kbd "C-;") 'my/hydra/body)

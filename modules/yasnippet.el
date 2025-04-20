@@ -2,6 +2,7 @@
   :diminish yas-minor-mode
   :custom
   (yas-snippet-dirs `(,(expand-file-name "snippets" user-emacs-directory)))
+  :bind (:map yas-minor-mode-map ("TAB" . nil))
   :init
   (yas-global-mode 1))
 
