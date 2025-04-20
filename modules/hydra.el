@@ -104,13 +104,27 @@
   ("p" flyspell-correct-move)
   ("q" nil))
 
+(defhydra my/hydra-ai (:color blue :hint nil :pre (message "AI"))
+  "
+  _a_ Ask             _i_ Insetr
+  _c_ Open chat       _r_ Rewrite
+  _s_ Send to chat
+  "
+  ("a" gptel-send)
+  ("c" gptel)
+  ("i" my/gptel-send)
+  ("r" my/gptel-rewrite)
+  ("s" my/gptel-send-to-chat)
+  ("q" nil))
+
 (defhydra my/hydra (:color blue :hint nil :pre (message "General commands"))
   "
   _c_ Create…   _e_ Edit…      _s_ Spelling…    _P_ Packages…   _x_   Expand region    _R_ Reload configuration
-  _o_ Open…     _G_ Git…       _h_ Help…                      _;_   Embark
+  _o_ Open…     _G_ Git…       _h_ Help…        _a_ AI          _;_   Embark
   _g_ Go to…    _t_ Toggle…    _D_ Desktop…                   _TAB_ Snippet
   "
   (";" embark-act)
+  ("a" my/hydra-ai/body)
   ("c" my/hydra-create/body)
   ("D" my/hydra-desktop/body)
   ("e" my/hydra-edit/body)
