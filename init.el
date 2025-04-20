@@ -90,7 +90,6 @@
 
 ;; AI
 (my/load-module "gptel")
-(my/load-module "elysium")
 
 ;; Org
 (my/load-module "org-bullets")

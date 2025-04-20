@@ -1,22 +1,41 @@
-(defun my/gptel-send ()
-  "Send prompt to gptel"
+(defvar my//gptel-chat "*llama3.1*")
+
+(defun my/gptel-send-to-chat ()
+  "Send prompt to gptel chat"
   (interactive)
-  (let ((prompt (read-string "Prompt: ")))
-    (kill-new prompt))
-  (when (use-region-p)
-    (kill-append "\n" nil)
-    (kill-append (filter-buffer-substring (mark) (point)) nil))
-  (gptel--suffix-send '("y" "g*Ollama*"))
-  (pop kill-ring)
-  (setq kill-ring-yank-pointer kill-ring))
+  (let (
+        (prompt (read-string "Prompt: "))
+        (is-region (use-region-p))
+        (region (filter-buffer-substring (if (mark) (mark) (point)) (point)))
+        )
+    (gptel my//gptel-chat)
+    (with-current-buffer my//gptel-chat
+      (insert prompt)
+      (when is-region
+        (insert "\n")
+        (insert region))
+      (gptel-send)
+      (display-buffer (current-buffer)))))
 
 (use-package gptel
+  :hook (gptel-mode . visual-line-mode)
   :config
-  (require 'gptel-transient)
   (add-hook 'gptel-post-stream-hook 'gptel-auto-scroll)
   (add-hook 'gptel-post-response-functions 'gptel-end-of-response)
-  (setq gptel-model 'qwen2.5-coder:latest
-        gptel-backend (gptel-make-ollama "Ollama"
-                        :host "localhost:11434"
-                        :stream t
-                        :models '(qwen2.5-coder:latest))))
+  (setq backend-ollama-llama (gptel-make-ollama "llama3.1"
+                               :host "localhost:11434"
+                               :stream t
+                               :models '(llama3.1:latest)))
+  (setq backend-ollama-qwen (gptel-make-ollama "qwen2.5"
+                              :host "localhost:11434"
+                              :stream t
+                              :models '(qwen2.5-coder:latest)))
+  (setq gptel-backend backend-ollama-llama)
+  (setq gptel-model 'llama3.1:latest)
+  (setf (alist-get 'org-mode gptel-prompt-prefix-alist) "** ")
+  (setf (alist-get 'org-mode gptel-response-prefix-alist) "")
+  :custom
+  (gptel-rewrite-default-action 'merge)
+  (gptel-use-header-line t)
+  (gptel-org-branching-context t)
+  (gptel-default-mode 'org-mode))
