@@ -106,7 +106,7 @@
 
 (defhydra my/hydra-ai (:color blue :hint nil :pre (message "AI"))
   "
-  _a_ Ask             _i_ Insetr
+  _a_ Ask             _i_ Insert
   _c_ Open chat       _r_ Rewrite
   _s_ Send to chat
   "

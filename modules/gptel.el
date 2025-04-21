@@ -47,8 +47,8 @@
                               :models '(qwen2.5-coder:latest)))
   (setq gptel-backend backend-ollama-llama)
   (setq gptel-model 'llama3.1:latest)
-  (setf (alist-get 'org-mode gptel-prompt-prefix-alist) "** ")
-  (setf (alist-get 'org-mode gptel-response-prefix-alist) "")
+  (setf (alist-get 'org-mode gptel-prompt-prefix-alist) ">>> ")
+  (setf (alist-get 'org-mode gptel-response-prefix-alist) "---\n")
   (add-to-list 'gptel-directives `(rewrite . ,my//code-snippet-directive))
   :custom
   (gptel-rewrite-default-action 'merge)
