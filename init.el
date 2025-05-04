@@ -40,7 +40,7 @@
 (my/load-config "org-babel")
 (my/load-config "org-capture")
 (my/load-config "org-indent")
-;; (my/load-config "org-protocol")
+(my/load-config "org-protocol")
 (my/load-config "org-refile")
 (my/load-config "which-key")
 
