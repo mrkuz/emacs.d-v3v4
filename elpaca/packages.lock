@@ -1,8 +1,4 @@
-((consult-omni :source #1="elpaca-menu-lock-file" :recipe
-               (:source "Init file" :protocol https :inherit t :depth treeless :type git :host github :repo
-                        "armindarvish/consult-omni" :branch "main" :files (:defaults "sources/*.el") :package
-                        "consult-omni" :ref "d0a24058bf0dda823e5f1efcae5da7dc0efe6bda"))
- (lv :source #1# :recipe
+((lv :source #1="elpaca-menu-lock-file" :recipe
      (:package "lv" :repo "abo-abo/hydra" :fetcher github :files ("lv.el") :source "MELPA" :protocol https :inherit t
                :depth treeless :ref "59a2a45a35027948476d1d7751b0f0215b1e61aa"))
  (hcl-mode :source #1# :recipe
@@ -19,14 +15,14 @@
              ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo"
               "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
               (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-             :source "MELPA" :protocol https :inherit t :depth treeless :ref "ca902ae02972bdd6919a902be2593d8cb6bd991b"))
+             :source "MELPA" :protocol https :inherit t :depth treeless :ref "f32cd7b09d518b629bfaa3eeb92b539891c6b9bc"))
  (magit-section :source #1# :recipe
                 (:package "magit-section" :fetcher github :repo "magit/magit" :files
                           ("lisp/magit-section.el" "docs/magit-section.texi" "magit-section-pkg.el") :source "MELPA"
-                          :protocol https :inherit t :depth treeless :ref "4145211a3591b44ab696e7be2ae2e83c73a07046"))
+                          :protocol https :inherit t :depth treeless :ref "acf71f7eb422c37a83d30673df88c66166a44e96"))
  (llama :source #1# :recipe
         (:package "llama" :fetcher github :repo "tarsius/llama" :files ("llama.el" ".dir-locals.el") :source "MELPA"
-                  :protocol https :inherit t :depth treeless :ref "48e5bc4919a4a29665362832d59ade8e248b0c3e"))
+                  :protocol https :inherit t :depth treeless :ref "0cc2daffded18eea7f00a318cfa3e216977ffe50"))
  (vterm :source #1# :recipe
         (:package "vterm" :fetcher github :repo "akermu/emacs-libvterm" :files
                   ("CMakeLists.txt" "elisp.c" "elisp.h" "emacs-module.h" "etc" "utf8.c" "utf8.h" "vterm.el"
@@ -44,7 +40,7 @@
                    (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                              "*-pkg.el"))
                   :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                  "47ce4bca22b66bd3f49e40af8a359e8cc28146de"))
+                  "24dd22186403a6566c26ce4996cdb1eedb1cc5cd"))
  (f :source #1# :recipe
     (:package "f" :fetcher github :repo "rejeep/f.el" :files
               ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo"
@@ -75,7 +71,7 @@
                      (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                "*-pkg.el"))
                     :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                    "8e3841c837b4b78bd72ad7f0436e919f39315a46"))
+                    "e390792b84aa61df29f899de118a8d93baf421b0"))
  (hydra :source #1# :recipe
         (:package "hydra" :repo "abo-abo/hydra" :fetcher github :files (:defaults (:exclude "lv.el")) :source "MELPA"
                   :protocol https :inherit t :depth treeless :ref "59a2a45a35027948476d1d7751b0f0215b1e61aa"))
@@ -86,7 +82,7 @@
                             (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                       "*-pkg.el"))
                            :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                           "5bdd734a87f67f6574664f63eb4d02a0bc74c0d0"))
+                           "80383ff42bd0047cde6e3a1dfb87bdb9e0340da3"))
  (lua-mode :source #1# :recipe
            (:package "lua-mode" :repo "immerrr/lua-mode" :fetcher github :files (:defaults (:exclude "init-tryout.el"))
                      :source "MELPA" :protocol https :inherit t :depth treeless :ref
@@ -98,7 +94,7 @@
                            (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                      "*-pkg.el"))
                           :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                          "d2d960bec164e91e1a3315b176e2bcc324e63c95"))
+                          "fc4fff89bae976ff4a594a538e6ef11820440c1f"))
  (kotlin-ts-mode :source #1# :recipe
                  (:package "kotlin-ts-mode" :fetcher gitlab :repo "bricka/emacs-kotlin-ts-mode" :files
                            ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -106,7 +102,7 @@
                             (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                       "*-pkg.el"))
                            :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                           "a25d56cecac9160ba7c140f982ec16ca7b2fe97f"))
+                           "051c9ef534956c235343fb41546623ff87a1695b"))
  (nix-ts-mode :source #1# :recipe
               (:package "nix-ts-mode" :fetcher github :repo "nix-community/nix-ts-mode" :files
                         ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -127,7 +123,7 @@
                   ("lisp/magit*.el" "lisp/git-*.el" "docs/magit.texi" "docs/AUTHORS.md" "LICENSE" ".dir-locals.el"
                    (:exclude "lisp/magit-section.el"))
                   :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                  "4145211a3591b44ab696e7be2ae2e83c73a07046"))
+                  "acf71f7eb422c37a83d30673df88c66166a44e96"))
  (transient :source #1# :recipe
             (:package "transient" :fetcher github :repo "magit/transient" :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -135,7 +131,7 @@
                        (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                  "*-pkg.el"))
                       :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                      "8daf9890ee65335a23eebc8919e9cfdd7c7249eb"))
+                      "49bbb29fd34b807948d4f2b91f61587c12a595f0"))
  (multi-vterm :source #1# :recipe
               (:package "multi-vterm" :fetcher github :repo "suonlight/multi-vterm" :files
                         ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -144,6 +140,34 @@
                                    "*-pkg.el"))
                         :source "MELPA" :protocol https :inherit t :depth treeless :ref
                         "36746d85870dac5aaee6b9af4aa1c3c0ef21a905"))
+ (flyspell-correct :source #1# :recipe
+                   (:package "flyspell-correct" :repo "d12frosted/flyspell-correct" :fetcher github :files
+                             ("flyspell-correct.el" "flyspell-correct-ido.el") :source "MELPA" :protocol https :inherit
+                             t :depth treeless :ref "1e7a5a56362dd875dddf848b9a9e25d1395b9d37"))
+ (treesit-auto :source #1# :recipe
+               (:package "treesit-auto" :fetcher github :repo "renzmann/treesit-auto" :files
+                         ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
+                          "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
+                          (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
+                                    "*-pkg.el"))
+                         :source "MELPA" :protocol https :inherit t :depth treeless :ref
+                         "016bd286a1ba4628f833a626f8b9d497882ecdf3"))
+ (helpful :source #1# :recipe
+          (:package "helpful" :repo "Wilfred/helpful" :fetcher github :files
+                    ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
+                     "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
+                     (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
+                               "*-pkg.el"))
+                    :source "MELPA" :protocol https :inherit t :depth treeless :ref
+                    "03756fa6ad4dcca5e0920622b1ee3f70abfc4e39"))
+ (org-appear :source #1# :recipe
+             (:package "org-appear" :fetcher github :repo "awth13/org-appear" :files
+                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
+                        "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
+                        (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
+                                  "*-pkg.el"))
+                       :source "MELPA" :protocol https :inherit t :depth treeless :ref
+                       "32ee50f8fdfa449bbc235617549c1bccb503cb09"))
  (org-bullets :source #1# :recipe
               (:package "org-bullets" :fetcher github :repo "integral-dw/org-bullets" :files
                         ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -152,6 +176,14 @@
                                    "*-pkg.el"))
                         :source "MELPA" :protocol https :inherit t :depth treeless :ref
                         "767f55feb58b840a5a04eabfc3fbbf0d257c4792"))
+ (gptel :source #1# :recipe
+        (:package "gptel" :repo "karthink/gptel" :fetcher github :files
+                  ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
+                   "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
+                   (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
+                             "*-pkg.el"))
+                  :source "MELPA" :protocol https :inherit t :depth treeless :ref
+                  "b44bad8800edb8e70b5a6bee53e5849b814d8ede"))
  (yasnippet-capf :source #1# :recipe
                  (:package "yasnippet-capf" :fetcher github :repo "elken/yasnippet-capf" :files
                            ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -159,15 +191,15 @@
                             (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                       "*-pkg.el"))
                            :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                           "de6446732b106965ea583c9e076770694f7226b8"))
+                           "f53c42a996b86fc95b96bdc2deeb58581f48c666"))
  (yasnippet-snippets :source #1# :recipe
                      (:package "yasnippet-snippets" :repo "AndreaCrotti/yasnippet-snippets" :fetcher github :files
                                ("*.el" "snippets" ".nosearch") :source "MELPA" :protocol https :inherit t :depth
-                               treeless :ref "46945ccf63122190dc564af4ec26f828eaa29b43"))
+                               treeless :ref "f2fdb1693719ec906c683037c5031ca1f3230d91"))
  (yasnippet :source #1# :recipe
             (:package "yasnippet" :repo "joaotavora/yasnippet" :fetcher github :files ("yasnippet.el" "snippets")
                       :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                      "5b315f1753480ebe669b157b8242448b5eafcfea"))
+                      "c1e6ff23e9af16b856c88dfaab9d3ad7b746ad37"))
  (cape :source #1# :recipe
        (:package "cape" :repo "minad/cape" :fetcher github :files
                  ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -175,10 +207,10 @@
                   (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                             "*-pkg.el"))
                  :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                 "f72ebcaeff4252ca0d7a9ac4636d8db0fdf54c55"))
+                 "f925182957ea11119e27c2ac7200cc1fbba5612a"))
  (corfu :source #1# :recipe
         (:package "corfu" :repo "minad/corfu" :files (:defaults "extensions/corfu-*.el") :fetcher github :source "MELPA"
-                  :protocol https :inherit t :depth treeless :ref "c302b0526ad9d0c99d1d0639df63f6ca65accfc3"))
+                  :protocol https :inherit t :depth treeless :ref "5e9a2229322541c1ee28b72128cf7c097b32dd5d"))
  (git-gutter :source #1# :recipe
              (:package "git-gutter" :repo "emacsorphanage/git-gutter" :fetcher github :files
                        ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -186,7 +218,7 @@
                         (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                   "*-pkg.el"))
                        :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                       "0d8ab98892ee26e2f976883603464d6822189103"))
+                       "21b171923baf8d4ae6f662548ebe11b527cf2e7e"))
  (highlight-parentheses :source #1# :recipe
                         (:package "highlight-parentheses" :fetcher sourcehut :repo "tsdh/highlight-parentheses.el"
                                   :files
@@ -201,30 +233,6 @@
          (:package "pulsar" :repo ("https://github.com/protesilaos/pulsar" . "pulsar") :files
                    ("*" (:exclude ".git" "COPYING" "doclicense.texi")) :source "GNU ELPA" :protocol https :inherit t
                    :depth treeless :ref "77416e6076af7ab3ccfb7a91915dd036ad968155"))
- (flyspell-correct :source #1# :recipe
-                   (:package "flyspell-correct" :repo "d12frosted/flyspell-correct" :fetcher github :files
-                             ("flyspell-correct.el" "flyspell-correct-ido.el") :source "MELPA" :protocol https :inherit
-                             t :depth treeless :ref "1e7a5a56362dd875dddf848b9a9e25d1395b9d37"))
- (treesit-auto :source #1# :recipe
-               (:package "treesit-auto" :fetcher github :repo "renzmann/treesit-auto" :files
-                         ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
-                          "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
-                          (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
-                                    "*-pkg.el"))
-                         :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                         "016bd286a1ba4628f833a626f8b9d497882ecdf3"))
- (vundo :source #1# :recipe
-        (:package "vundo" :repo ("https://github.com/casouri/vundo" . "vundo") :files ("*" (:exclude ".git" "test"))
-                  :source "GNU ELPA" :protocol https :inherit t :depth treeless :ref
-                  "b89f719824fe5da0f6a7590fad3ece798fd59909"))
- (helpful :source #1# :recipe
-          (:package "helpful" :repo "Wilfred/helpful" :fetcher github :files
-                    ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
-                     "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
-                     (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
-                               "*-pkg.el"))
-                    :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                    "6a4d5e0760ba96a24cd13052233c6edfb34d022c"))
  (dumb-jump :source #1# :recipe
             (:package "dumb-jump" :repo "jacktasia/dumb-jump" :fetcher github :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -232,7 +240,7 @@
                        (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                  "*-pkg.el"))
                       :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                      "737267a6139a988369cb95ecd365b2db95e05db0"))
+                      "42f97dea503367bf45c53a69de959177b06b0f59"))
  (goto-last-change :source #1# :recipe
                    (:package "goto-last-change" :repo "camdez/goto-last-change.el" :fetcher github :files
                              ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -241,6 +249,10 @@
                                         "README*" "*-pkg.el"))
                              :source "MELPA" :protocol https :inherit t :depth treeless :ref
                              "58b0928bc255b47aad318cd183a5dce8f62199cc"))
+ (vundo :source #1# :recipe
+        (:package "vundo" :repo ("https://github.com/casouri/vundo" . "vundo") :files ("*" (:exclude ".git" "test"))
+                  :source "GNU ELPA" :protocol https :inherit t :depth treeless :ref
+                  "30f85b4ae1f2a7189d44bb738b49559928d046cb"))
  (undo-fu :source #1# :recipe
           (:package "undo-fu" :fetcher codeberg :repo "ideasman42/emacs-undo-fu" :files
                     ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -248,7 +260,7 @@
                      (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                "*-pkg.el"))
                     :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                    "399cc12f907f81a709f9014b6fad0205700d5772"))
+                    "545e29459e71a9aca81c96c1385d43a5696e27e9"))
  (expand-region :source #1# :recipe
                 (:package "expand-region" :repo "magnars/expand-region.el" :fetcher github :files
                           ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -280,15 +292,15 @@
                   (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                             "*-pkg.el"))
                  :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                 "c83c54d3d746e83861bcb22b0309c66a2d4db17f"))
+                 "3b72275fce66162770b53cf72eb72515c3e68492"))
  (embark-consult :source #1# :recipe
                  (:package "embark-consult" :repo "oantolin/embark" :fetcher github :files ("embark-consult.el") :source
                            "MELPA" :protocol https :inherit t :depth treeless :ref
-                           "d5df0eff182b014ab49328a4dbb1d69eb7faafbd"))
+                           "89c7610fa7988b6c93029f87afa4ba6b7768bf81"))
  (embark :source #1# :recipe
          (:package "embark" :repo "oantolin/embark" :fetcher github :files ("embark.el" "embark-org.el" "embark.texi")
                    :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                   "d5df0eff182b014ab49328a4dbb1d69eb7faafbd"))
+                   "89c7610fa7988b6c93029f87afa4ba6b7768bf81"))
  (consult :source #1# :recipe
           (:package "consult" :repo "minad/consult" :fetcher github :files
                     ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -296,7 +308,7 @@
                      (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                "*-pkg.el"))
                     :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                    "449e30394319c4b008a0eb1d61143b917e86f047"))
+                    "d32cccdcb5559b503306291fa9f52df19594d687"))
  (marginalia :source #1# :recipe
              (:package "marginalia" :repo "minad/marginalia" :fetcher github :files
                        ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -304,7 +316,7 @@
                         (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                   "*-pkg.el"))
                        :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                       "c51fd9e4d4258543e0cd8dedda941789163bec5a"))
+                       "aa8e48b86f66739a86fb2e180103f8f9682004be"))
  (orderless :source #1# :recipe
             (:package "orderless" :repo "oantolin/orderless" :fetcher github :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -312,10 +324,10 @@
                        (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                  "*-pkg.el"))
                       :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                      "254f2412489bbbf62700f9d3d5f18e537841dcc3"))
+                      "082a487f79ca5e960046a31599a5f97dac79a858"))
  (vertico :source #1# :recipe
           (:package "vertico" :repo "minad/vertico" :files (:defaults "extensions/vertico-*.el") :fetcher github :source
-                    "MELPA" :protocol https :inherit t :depth treeless :ref "c3b788b6bea10e3493ebc05a96bbde294824cff6"))
+                    "MELPA" :protocol https :inherit t :depth treeless :ref "d8dc49a3520ab908c2b0f62a4a8ae32ca23f2726"))
  (doom-modeline :source #1# :recipe
                 (:package "doom-modeline" :repo "seagle0128/doom-modeline" :fetcher github :files
                           ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -323,7 +335,7 @@
                            (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                      "*-pkg.el"))
                           :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                          "1ce87bea1fcf045d1d2cb52e8e7e2bed7d89bf3a"))
+                          "5d9f6a8246a68e0923668305060452908dc8b962"))
  (nerd-icons-corfu :source #1# :recipe
                    (:package "nerd-icons-corfu" :fetcher github :repo "LuigiPiucco/nerd-icons-corfu" :files
                              ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -339,7 +351,7 @@
                                 (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE"
                                           "README*" "*-pkg.el"))
                                :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                               "46f57138e57329d841b1745e586b4f2c69f82b87"))
+                               "d9f41469e46bcf7b4ae0dd0b1ce1abe15c191a53"))
  (nerd-icons-dired :source #1# :recipe
                    (:package "nerd-icons-dired" :repo "rainstormstudio/nerd-icons-dired" :fetcher github :files
                              ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi"
@@ -347,7 +359,7 @@
                               (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE"
                                         "README*" "*-pkg.el"))
                              :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                             "c0b0cda2b92f831d0f764a7e8c0c6728d6a27774"))
+                             "69b5d3176b7bb08ac1f477cf7c5a491b9b0b5b54"))
  (nerd-icons-completion :source #1# :recipe
                         (:package "nerd-icons-completion" :repo "rainstormstudio/nerd-icons-completion" :fetcher github
                                   :files
@@ -357,11 +369,11 @@
                                    (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE"
                                              "README*" "*-pkg.el"))
                                   :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                                  "8e5b995eb2439850ab21ba6062d9e6942c82ab9c"))
+                                  "e15e21a263bad06424982c11e8d68ffe1372a4e7"))
  (nerd-icons :source #1# :recipe
              (:package "nerd-icons" :repo "rainstormstudio/nerd-icons.el" :fetcher github :files (:defaults "data")
                        :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                       "14f7278dd7eb5eca762a6ff32467c72c661c0aae"))
+                       "f3e7ba37642455e5627968b1031faeefbcac1245"))
  (impatient-mode :source #1# :recipe
                  (:package "impatient-mode" :fetcher github :repo "skeeto/impatient-mode" :files
                            ("*.html" "*.js" "impatient-mode.el") :source "MELPA" :protocol https :inherit t :depth
@@ -406,14 +418,14 @@
                           (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*"
                                     "*-pkg.el"))
                          :source "MELPA" :protocol https :inherit t :depth treeless :ref
-                         "de767a4952b2375a2ce1a2f7fe17a417bfbf512e"))
+                         "57a7b63fe467eb89b716fdd1729d47f0b789727b"))
  (elpaca-use-package :source #1# :recipe
                      (:package "elpaca-use-package" :wait t :repo "https://github.com/progfolio/elpaca.git" :files
                                ("extensions/elpaca-use-package.el") :main "extensions/elpaca-use-package.el" :build
                                (:not elpaca--compile-info) :source "Elpaca extensions" :protocol https :inherit t :depth
-                               treeless :ref "d6e99f406ebd1e8803fe3446c004cd90ef2c49ec"))
+                               treeless :ref "f0bbcec414ef7ec7b9ac7caee249dafc0b7c3fd4"))
  (elpaca :source
    #1# :recipe
    (:source nil :protocol https :inherit ignore :depth 1 :repo "https://github.com/progfolio/elpaca.git" :ref
-            "d6e99f406ebd1e8803fe3446c004cd90ef2c49ec" :files (:defaults "elpaca-test.el" (:exclude "extensions"))
+            "f0bbcec414ef7ec7b9ac7caee249dafc0b7c3fd4" :files (:defaults "elpaca-test.el" (:exclude "extensions"))
             :build (:not elpaca--activate-package) :package "elpaca")))
